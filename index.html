@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>My first website</title>
+
+            <meta charset="UTF-8">
+            <meta name="author" content="Lara">
+
+        </head>
+        <body>
+
+            <form name="customer" action="checkout.html" onsubmit="return validateForm();">
+                <label for="name">Name :</label>
+                <input type="text" name="name" id="name" required>
+
+                <div class="input-group">
+                    <label>Pencils($1.00 each)?</label>
+                    <input type="number" name="pencils" id="pencils" min="0" value="0">
+                </div>
+
+                <div class="input-group">
+                    <label>Notebooks($2.50 each)?</label>
+                    <input type="number" name="notebooks" id="notebooks" min="0" value="0">
+                </div>
+
+                <div class="input-group">
+                    <label>How much money do you have?</label>
+                    <input type="number" name="budget" id="budget" required>
+                </div>
+
+                <button type="submit">Go to Checkout</button>
+
+            </form>
+        </body>
+    </html>
